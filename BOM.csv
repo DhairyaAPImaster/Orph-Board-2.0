@@ -1,0 +1,19 @@
+Item,Description,Supplier,Unit Price (USD),Link
+PCB,PCB fabrication,JLCPCB,4,https://jlcpcb.com/
+ESP32-WROOM-32,ESP32 Wi-Fi/Bluetooth module,Robu.in,3.23,https://robu.in/product/esp-32s-wifi-bluetooth-combo-module/
+AMS1117-3.3,3.3V 1A fixed-output LDO voltage regulator,Robu.in,0.37,https://robu.in/product/ams1117-3-3-advanced-monolithic-systems-3-3v-1a-fixed-output-ldo-linear-voltage-regulator-4-pin-sot-223/
+CP2102N-A02-GQFN20R,Silicon Labs 3 Mbps USB-to-UART bridge,Robu.in,3.12,https://robu.in/product/cp2102n-a02-gqfn20r-skyworks-silicon-labs-3mbps-usb-to-uart-usb-2-0-qfn-20-ep3x3-usb-converters-rohs/
+SP0503BAHTG,Littelfuse ESD protection device,Robu.in,0.32,https://robu.in/product/sp0503bahtg-littelfuse-sp0503bahtg-esd-protection-device-tvs-8-5-v-sot-143-4-pins-5-5-v-spa-sp05-series/
+16-pin USB-C connector,Female USB Type-C SMD connector,Robu.in,0.29,https://robu.in/product/u262-161n-4bs165-xkb-5a-1-16p-female-40%E2%84%8385%E2%84%83-type-c-smd-usb-connectors-rohs/
+1 k ohm resistor,0603 SMD resistor,Robu.in,0.11,https://robu.in/product/1k-ohm-1-4w-0603-surface-mount-chip-resistor-pack-of-100/
+100 nF capacitor,0603 SMD multilayer ceramic capacitor,Robu.in,0.11,https://robu.in/product/100nf-0603-surface-mount-multilayer-ceramic-capacitor-pack-of-40/
+10 µF capacitor,0603 SMD MLCC capacitor,Robu.in,0.11,https://robu.in/product/c0603c106m9pactu-kemet-cap-smd-mlcc-10-%c2%b5f-6-3-v-0603-pack-of-1/
+5.1 kohm resistor,0603 SMD resistor,Robu.in,0.11,https://robu.in/product/rc0603jr-075k1l-yageo-res-thick-film-0603-5-1k-ohm-5-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r/
+Push buttons,6Ã—6Ã—5 mm tactile push buttons,Robu.in,0.11,https://robu.in/product/6x6x5mm-tactile-push-button-switch-pack-of-20/
+10 k ohm resistor,0603 SMD resistor,Robu.in,0.11,https://robu.in/product/yageo-10k-ohm-1-4w-0603-surface-mount-chip-resistor-pack-of-50/
+1 µF capacitor,0603 SMD capacitor,Robu.in,0.11,https://robu.in/product/1uf-1000nf-50v-capacitor-0603-smd-package-pack-of-20/
+10-pin pin headers,1.27 mm 2Ã—40 male double-row header strip (pack of 3),Robu.in,0.3,https://robu.in/product/1-27mm-2x40-pin-male-double-row-header-strip-pack-of-3/
+3DP,3D-printed parts,#Printing-legion,2,NA
+Shipping + taxes,Shipping + taxes,NA,10,NA
+,,,,
+TOTAL,24.4 USD,,,
